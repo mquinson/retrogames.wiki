@@ -3,9 +3,13 @@
 In this project, you will improve your Python programming skills
 through the creation of games from the eighties. We will program three
 /retrogames/ of increasing complexity, ending with the nice [[https://en.wikipedia.org/wiki/Oids][OIDS]] game.
-Complete Python beginners should beginning with the first lessons of
-the [[http://webloria.loria.fr/~quinson/PLM/][PLM]] before proceeding with this project.
 
-To start now, just proceed to the [[first
-lesson][https://github.com/mquinson/retrogames/blob/master/retrogames.org]].
+Prerequisites:
+- Complete Python beginners should beginning with the first lessons of
+  the [[http://webloria.loria.fr/~quinson/PLM/][PLM]] before proceeding with this project.
+- This project is best viewed with Linux. If you don't have a Linux box
+  at hand, please proceed to [Installation].
+
+If you are ready, proceed to your first game creation: [Scratch the rocket].
+
 
