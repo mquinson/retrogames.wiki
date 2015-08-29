@@ -2,7 +2,7 @@
 
 In this project, you will improve your Python programming skills
 through the creation of games from the eighties. We will program three
-/retrogames/ of increasing complexity, ending with the nice
+_retrogames_ of increasing complexity, ending with the nice
 [[OIDS|https://en.wikipedia.org/wiki/Oids]] game.
 
 ##### Prerequisites:
