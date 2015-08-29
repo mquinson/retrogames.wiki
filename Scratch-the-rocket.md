@@ -1,0 +1,114 @@
+
+##### Objectives
+- Discover the used Game Engine
+- Write a simplistic but complete game
+
+## Warm up
+
+Before we start, if it's not done already, please [Install
+Linux](Installing-Python3-on-Linux) and a [decent
+editor](Installing-Python3-on-Linux#installing-a-decent-editor).
+Install the engine dependencies (```sudo apt-get install
+python3-tk```).  And finally, download and unpack the [game
+engine](http://pages.cpsc.ucalgary.ca/~aycock/engine.tar.gz).
+
+You can shortly try the provided games as an appetizer:
+```
+python3 invader.py
+python3 missile.py
+python3 nightdriver.py
+python3 asteroids.py
+python3 target.py
+```
+
+You can try to read the source code of these game. You will probably
+find them easy by the end of this project, but it can surely seem a bit
+complex for now. You could prefer the eg-*.py example files.
+
+Please have a look at the box example, reproduced here:
+``` python
+import engine
+
+WIDTH = 640
+HEIGHT = 480
+
+class Box(engine.GameObject):
+	def __init__(self):
+		super().__init__(0, 0, +1, 0, 'square', 'red')
+
+if __name__ == '__main__':
+	engine.init_screen(WIDTH, HEIGHT)
+	engine.init_engine()
+	box = Box()
+	engine.add_obj(box)
+	engine.engine()
+```
+
+If you run it (with ```python3 eg-box.py```), you can see that it
+creates a red box that moves slowly to the right. Of course, we don't
+understand everything in this example, but we will try to modify it
+anyway.
+
+Instead of this boring right move, we build some more chaotic
+behavior. Change the line beginning with super() as follows (+1 became
+0), and restart it.  
+``` python
+		super().__init__(0, 0, 0, 0, 'square', 'red')
+```
+
+The box does not move on its own anymore. Now add the following right
+below that line, and restart it.
+``` python
+	def move(self):
+		self.x += 2
+		self.y += 1
+```
+
+Aha. It moves as expected. Try importing the [random
+module](https://docs.python.org/3/library/random.html) in your script,
+and play a bit with the
+[random.randrange()](https://docs.python.org/3/library/random.html#random.randrange)
+function to get your square moving frantically on screen.
+
+Once it's done, have a look at the eg-keybox.py example, and make sure
+that the "game" stops when the Escape key is pressed. Check the (very
+short) [API
+reference](https://github.com/mquinson/retrogames/blob/master/engine-reference.pdf)
+to see how to stop the engine.
+
+You can also learn from ```eg-box-exit.py``` to ensure that your game
+stops when the box moves out ot the screen.
+
+## A game skeleton
+
+We will now write a simple game where you should control the descent
+of a lander module so that it lands safely. The gravity tends to
+increase the lander speed continuously, and if the lander hits the
+ground too quickly, it scratches.
+
+Add a global variable to your program by adding a line that reads:
+```speed = 0``` near the top. Then modify your ```move(self)```
+function so that the y position is decreased by speed and speed itself
+is increased by 0.1. Remember that in Python, every function that
+wants to access a global variable must declare it. Your method will
+probably read as follows:
+``` python
+	def move(self):
+		global speed
+		self.y -= speed
+		speed += 0.5
+```
+
+Now, change your keyboard handler so that pressing on space decreases
+a bit the descent speed, as would a reactor do. Tinker a bit with your
+game to get the values right: The gravity must not be too heavy nor
+light, and the motor should not be too powerful nor weak.
+
+It's turning into something already!
+
+## Adding some flesh
+
+For now, it's not a rocket, it's a square. Not a surprise that it
+flies so badly! Have a look at ```eg-poly.py``` to see how to register
+a new shape to the engine, and use it in your game to draw a nice
+lunar lander.
