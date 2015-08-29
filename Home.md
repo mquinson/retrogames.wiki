@@ -5,11 +5,11 @@ through the creation of games from the eighties. We will program three
 /retrogames/ of increasing complexity, ending with the nice
 [[OIDS|https://en.wikipedia.org/wiki/Oids]] game.
 
-Prerequisites:
-- Complete Python beginners should first spend some time on
+##### Prerequisites:
+- Absolute Python beginners should first spend some time on
   [[the PLM|http://webloria.loria.fr/~quinson/PLM/]].
-- This project is best viewed with Linux. On need, please read
-  [[Installing Python3 on Linux]].
+- You will use Python3 and Linux, so you may need to 
+  [[install them|Installing Python3 on Linux]].
 
 If you are ready, proceed to your first game creation: [[Scratch the rocket]].
 
