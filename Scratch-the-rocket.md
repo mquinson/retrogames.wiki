@@ -109,6 +109,11 @@ It's turning into something already!
 ## Adding some flesh
 
 For now, it's not a rocket, it's a square. Not a surprise that it
-flies so badly! Have a look at ```eg-poly.py``` to see how to register
-a new shape to the engine, and use it in your game to draw a nice
-lunar lander.
+flies so badly! Have a look at ```eg-poly.py``` and register a nice
+lunar lander shape to the engine, and use it in your game. Hint: you
+need to import the Python [turtle
+module](https://docs.python.org/3/library/turtle.html).
+
+Here is what I got.
+
+![First Screencast of Rocket](rocket-step1.gif)
