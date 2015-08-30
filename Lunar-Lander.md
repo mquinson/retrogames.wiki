@@ -136,3 +136,12 @@ if __name__ == '__main__':
 
 And then write your collision functions for ```{Ground, Lander}``` and
 ```{Lander, Ground}``` using this.
+
+![Second screencast of the Lander game](lander-step2.gif)
+
+Since the ground collision detection involves quite a lot of
+computation, we could precompute the ```ymin``` and ```ymax``` for
+each lunar ```x``` position, but it does not seem to be necessary on
+my machine so I did not do it yet.
+
+Always remember: premature optimization is the root of all evil -- Knuth.
