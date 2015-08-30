@@ -117,3 +117,45 @@ module](https://docs.python.org/3/library/turtle.html).
 Here is what I got.
 
 ![First Screencast of Rocket](rocket-step1.gif)
+
+I declared two shapes: a regular one, and one with
+the motor. When space is pressed, I switch to the one with the motor:
+``` python
+		lander.shape = "lander with motor"
+```
+Then I switch back to the regular shape after 20 animation steps.
+
+## Let the sun shine
+
+For now, you cannot win or loose in this game, which is boring. The
+game just quits when the lander gets out of the screen. We will add a
+sun above, from which the rocket should remain distant if you don't
+want to burn.
+
+Adding the sun is easy. Once you declared a suited 'sun' shape, simply
+do:
+
+``` python
+class Sun(engine.GameObject):
+	def __init__(self):
+		super().__init__(0,(HEIGHT/2)-2, 0, 0, 'sun', 'yellow')
+
+...
+
+	engine.add_obj(Sun())
+```
+
+Next, you need to detect when the rocket touches the sun. The easiest
+is to add a test in the move() function of your lander. If the y
+becomes larger than a given quantity, then you touch the sun and
+burn. If it happens, you want to display a large message (for example
+using the ```banner()``` function of the ```missile.py``` file).
+
+![Second Screencast of Rocket](rocket-step2.gif)
+
+## Touch down and win (or not)
+
+We need to add a sun above, and a ground below. If the rocket comes
+too close to the sun, you burn. If it touches the ground too quickly,
+you crash. If it touches the ground smoothly, you win.
+
