@@ -112,9 +112,14 @@ It's turning into something already!
 
 For now, it's not a rocket, it's a square. Not a surprise that it
 flies so badly! Have a look at ```eg-poly.py``` and register a nice
-lunar lander shape to the engine, and use it in your game. Hint: you
+lunar lander shape to the engine, and use it in your game. Hints: you
 need to import the Python [turtle
-module](https://docs.python.org/3/library/turtle.html).
+module](https://docs.python.org/3/library/turtle.html), and set your
+heading to 90 so that your rocket looks upside.
+``` python
+	def heading(self):
+		return 90
+```
 
 Here is what I got.
 
@@ -157,7 +162,21 @@ using the ```banner()``` function of the ```missile.py``` file).
 
 ## Touch down and win (or not)
 
-We need to add a sun above, and a ground below. If the rocket comes
-too close to the sun, you burn. If it touches the ground too quickly,
-you crash. If it touches the ground smoothly, you win.
+And now, we need to add the ground. The easiest is to declare a
+compound shape, and add a set of points in it:
 
+``` python
+	s = Shape("compound")
+	ground = ((-320, 120), (-280, 41), (-240, 27),
+          (-200, 59), (-160, 25), (-120, 43), (-80, 56),
+          (-40, 20), (0, 20), (40, 20), (80, 44),
+          (120, 28), (160, 66), (200, 29), (240, 64),
+          (280, 34), (320, 140), (320, 0), (-320,0) ) 
+	s.addcomponent(ground, "black", "black")
+	turtle.register_shape('ground', s)
+```
+
+If the lander touches the ground too quickly, it crashes. If it
+touches the ground smoothly, you win the game.
+
+![Fourth screencast of the Rocket game](rocket-step3.gif)
