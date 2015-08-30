@@ -180,3 +180,17 @@ If the lander touches the ground too quickly, it crashes. If it
 touches the ground smoothly, you win the game.
 
 ![Fourth screencast of the Rocket game](rocket-step3.gif)
+
+## Cleaning up
+
+This is it. The first game is done. Before moving to the next project,
+take some time to review your code and clean up what should be. Kill
+the dead code, rename the misnamed functions and variables, and write
+some documentation to your functions.
+
+Reviewing and cleaning your code once it's written is something that
+you should always do. In most cases, nobody but yourself will read
+your code, so you may be tempted to skip that step. But actually,
+that's the very reason why you really should clean your code: the
+yourself of tomorow will hate the yourself of today if you don't clean
+your code!
