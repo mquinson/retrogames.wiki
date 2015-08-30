@@ -197,3 +197,7 @@ your code, so you may be tempted to skip that step. But actually,
 that's the very reason why you really should clean your code: the
 yourself of tomorow will hate the yourself of today if you don't clean
 your code!
+
+Instead of a global named speed, you could use the variable
+lander.deltay. Actually, every game object as a deltay and a deltax
+fields that you could use.

@@ -1,5 +1,89 @@
-
-
 This new project extends the previous game: The lander will move not
-only vertically but change its direction too,, and we will implement
+only vertically but change its direction too, and we will implement
 several levels.
+
+## Exploring the world
+
+Extend the keyboard handler so that the Left and Right keys change the
+heading of your ship. You can also use the Up key to control the motor
+instead of the space key. The motor thrust should change the deltax
+and deltay of your ship depending on the heading.
+
+You will need the [trigonometric
+functions](https://docs.python.org/2/library/math.html#math.cos), from
+the math module. Also, it's much easier if (0,0) is the center of your
+lunar shape(s), as it is by default the rotation center when you change
+the heading of your ship.
+
+The game stops when the lander gets out of the screen. To change this,
+define a ```isoob()``` function in your lander. You will find the
+eg-anim.py example inspiring, but instead of bouncing on the walls as
+in this example, you probably want to wrap around the world: when you
+go too much to the left, you end up on the right of the screen. Make
+sure that your ```isoob()``` always returns False: the engine will
+delete your lander (and end the game) as soon as this method returns
+True.
+
+## Let it burn, let it burn
+
+Checking on the lander altitude is not enough anymore to see if it
+touches the sun, because the sun is not of the same height
+everywhere. We could change our test, taking the ```x``` position into
+account, but the engine provides a better way to deal with the
+collisions, that will turn very helpful when we will add bullets and
+enemies to our game (in the next project).
+
+You can declare a function that is called for each pair of objects in
+your game as follows:
+``` python
+def collision_cb_SL(sun, lander):
+	# Do something useful
+def collision_cb_LS(lander, sun):
+	collision_cb_SL(sun, lander)
+[...]
+if __name__ == '__main__':
+	[...]
+	# Call collision_cb_SL() each step for each pair of {Sun, Lander}
+	engine.register_collision(Sun, Lander, collision_cb_SL)
+	# Call collision_cb_LS() each step for each pair of {Lander, Sun}
+	engine.register_collision(Lander, Sun, collision_cb_LS)
+```
+
+It is really bothersome that the engine forces us to register both
+functions, and you may want modify the engine after a while, to make
+it a bit more cleaver and user friendly. But let's use it unmodified
+for now.
+
+The simplest way to detect whether two objects collide is to determine
+whether the distance between them is smaller than the sum of their
+radius.
+
+In the asteroid and invader examples, every object is given a
+```get_bc()``` function that returns the position and radius of the
+object. The collision detection is then done by the
+```iscoll_circle(obj1,obj2)``` function that calls this ```get_bc()```
+on both objects. The function names are improvable, but the logic is
+there.
+
+In my code, I added a ```get_bounding_circle()``` to both my lander
+and my sun, and then my ```collision_cb_SL()``` above uses a
+```iscolliding_circle(obj1, obj2)``` that is similar to the
+```iscoll_circle(obj1,obj2)``` of the examples.
+
+``` python
+# In my Lander
+	def get_bounding_circle(self):
+		# bounding circle, for circle-based collision detection
+		return self.x, self.y, 8 # the radius of my lander shape happens to be 8
+```
+
+I also made my sun much larger (and higher) so that it covers the
+whole screen width. Since its center is out of screen, the engine
+would remove it quickly, so I rewrote its isoob() function to always
+return False. My rocket can move out of the screen on the upper
+boundary, but it will hit the sun there, or soon move back on screen
+so that's okay.
+
+
+
+
