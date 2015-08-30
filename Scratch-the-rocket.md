@@ -104,6 +104,8 @@ a bit the descent speed, as would a reactor do. Tinker a bit with your
 game to get the values right: The gravity must not be too heavy nor
 light, and the motor should not be too powerful nor weak.
 
+![First screencast of the Rocket game](rocket-step0.gif)
+
 It's turning into something already!
 
 ## Adding some flesh
@@ -116,7 +118,7 @@ module](https://docs.python.org/3/library/turtle.html).
 
 Here is what I got.
 
-![First Screencast of Rocket](rocket-step1.gif)
+![Second screencast of the Rocket game](rocket-step1.gif)
 
 I declared two shapes: a regular one, and one with
 the motor. When space is pressed, I switch to the one with the motor:
@@ -151,7 +153,7 @@ becomes larger than a given quantity, then you touch the sun and
 burn. If it happens, you want to display a large message (for example
 using the ```banner()``` function of the ```missile.py``` file).
 
-![Second Screencast of Rocket](rocket-step2.gif)
+![Third screencast of the Rocket game](rocket-step2.gif)
 
 ## Touch down and win (or not)
 
