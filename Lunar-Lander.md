@@ -99,9 +99,15 @@ to detect when the lander touches the ground. Instead, we need to
 compute the highest ground point on the X interval currently occupied
 by the lander. This can be computed by iterating over the points of
 the shape. The code is a bit more complicated than what we've written
-so far, but with a pen and paper, you should figure it out easily.
+so far, but with a pen and paper (and the [Thales
+theorem](https://en.wikipedia.org/wiki/Intercept_theorem)), you should
+figure it out anyway.
 
-Here is what my Ground looks like to prepare that computation:
+To prepare this computation, my Ground looks as follows. I compute the
+ymin and ymax of the interval at the same time because we can only
+land on flat surfaces (where ```ymin==ymax```), so I will need both
+information soon.
+
 ``` python
 level1 = ((-320, 120), (-280, 41), (-240, 27), (-200, 59), (-160, 25),
   (-120, 43), (-80, 56), (-40, 20), (0, 20), (40, 20), (80, 44), (120, 28),
@@ -127,3 +133,6 @@ if __name__ == '__main__':
 	[...]
 	ground = Ground( level1 )
 ```
+
+And then write your collision functions for ```{Ground, Lander}``` and
+```{Lander, Ground}``` using this.
