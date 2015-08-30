@@ -50,9 +50,8 @@ if __name__ == '__main__':
 ```
 
 It is really bothersome that the engine forces us to register both
-functions, and you may want modify the engine after a while, to make
-it a bit more cleaver and user friendly. But let's use it unmodified
-for now.
+functions, and you may want modify the engine to make it a bit more
+cleaver and user friendly. But let's use it unmodified for a while...
 
 The simplest way to detect whether two objects collide is to determine
 whether the distance between them is smaller than the sum of their
@@ -74,7 +73,7 @@ and my sun, and then my ```collision_cb_SL()``` above uses a
 # In my Lander
 	def get_bounding_circle(self):
 		# bounding circle, for circle-based collision detection
-		return self.x, self.y, 8 # the radius of my lander shape happens to be 8
+		return self.x, self.y, 8 # the radius of my lander shape is 8
 ```
 
 I also made my sun much larger (and higher) so that it covers the
@@ -84,6 +83,13 @@ return False. My rocket can move out of the screen on the upper
 boundary, but it will hit the sun there, or soon move back on screen
 so that's okay.
 
+![First screencast of the Lander game](lander-step1.gif)
 
+One conclusion of this section is that you are often free to change
+the game rules when you program. I chose this engine because it is
+simple enough for you to read and adapt on need, but you will probably
+have to adapt a lot of software during your career as a
+researcher. Always remember that this is a possibility, and use it
+wisely.
 
-
+## 
