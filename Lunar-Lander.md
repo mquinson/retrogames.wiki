@@ -92,4 +92,38 @@ have to adapt a lot of software during your career as a
 researcher. Always remember that this is a possibility, and use it
 wisely.
 
-## 
+## Touch down
+
+Since the ground is far from being circular, we need another approach
+to detect when the lander touches the ground. Instead, we need to
+compute the highest ground point on the X interval currently occupied
+by the lander. This can be computed by iterating over the points of
+the shape. The code is a bit more complicated than what we've written
+so far, but with a pen and paper, you should figure it out easily.
+
+Here is what my Ground looks like to prepare that computation:
+``` python
+level1 = ((-320, 120), (-280, 41), (-240, 27), (-200, 59), (-160, 25),
+  (-120, 43), (-80, 56), (-40, 20), (0, 20), (40, 20), (80, 44), (120, 28),
+  (160, 66), (200, 29), (240, 64), (280, 34), (320, 120),(320, 0),(-320,0))
+class Ground(engine.GameObject):
+	points = None
+	def __init__(self,points):
+		self.points = points
+		s = Shape("compound")
+		s.addcomponent(points, "black", "black")
+		turtle.register_shape('ground', s)
+		super().__init__(0,-HEIGHT/2+2, 0, 0, "ground", "black")
+	def heading(self):
+		return 90
+	def compute_yminmax(self, xmin, xmax):
+		ymin = 0
+		ymax = 0
+		# Do the computation here using self.points
+		return ymin,ymax
+[...]
+if __name__ == '__main__':
+	global ground
+	[...]
+	ground = Ground( level1 )
+```
