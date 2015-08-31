@@ -4,4 +4,6 @@
 - Game 2: [[Lunar Lander]]
 - Game 3: [[OIDS]]
 
+[[Get a decent code editor|A-decent-code-editor]]
+
 [[Install your machine|Installing Python3 on Linux]]

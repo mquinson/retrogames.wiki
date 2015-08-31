@@ -1,43 +1,36 @@
-## TL;DR
-- Get Python3, and the needed modules: ```sudo apt-get install python3-tk```
-- Download [the game engine](http://pages.cpsc.ucalgary.ca/~aycock/engine.tar.gz)
-  from the author web page, and unpack it.
-- You're set, move to the first game: [[Scratch-the-rocket]]
+If you are serious about computers and computer science, you will need
+probably have to have a Linux partition at some point, or at least a
+Linux virtual machine. But don't worry, using Linux is very easy
+nowadays. In my opinion, Linux is even much simpler and more intuitive
+(once you get the general ideas) than Windows or Mac. If you have
+issues mastering your Windows system, I think that it is not just you.
+You should try Linux to see whether it's a better fit for you. 
 
-This assumes that you have a Linux box. If you are serious about
-computers and computer science, you *must* have a Linux partition (or
-at least a Linux virtual machine). If this is new to you, then keep
-reading that page.
-
-You will also need a decent code editor. Note that mousepad is *not* a
-decent code editor, while gedit is only barely decent. Some code
-editors are presented
-[[below|https://github.com/mquinson/retrogames/wiki/Installing-Python3-on-Linux#installing-a-decent-editor]].
-
-## Installing Linux
-
-There is several ways to install Linux:
+This page describes several ways to install Linux:
 - [[In a partition of your disk|Installing-Python3-on-Linux#installing-linux-in-a-partition]], the prefered way.
 - [[As a virtual machine|Installing-Python3-on-Linux#installing-linux-in-a-virtual-machine]], if you cannot stop using Windows yet.
 - [[On an USB stick|https://github.com/mquinson/retrogames/wiki/Installing-Python3-on-Linux#booting-linux-from-a-usb-stick]], if you cannot install anything on that computer.
 
 #### Installing Linux in a partition
+
 Installing Linux in a partition is the most classical approach. Then,
 Linux and Windows (or Mac) will share the space on your hard disk, and
 you'll have to chose between Linux and Windows when the machine
 starts. This approach is advised as you get a "real" Linux, with no
 limitation. If you don't know which distribution of Linux to chose
-then pick a Ubuntu, but that's not mandatory. I use Debian myself and
-many of my friends use Arch Linux or even a venerable Gentoo.
+then pick a Ubuntu. I use Debian myself and many of my friends use
+Arch Linux or even a venerable Gentoo, but Ubuntu is a good first
+choice.
 
 Installing Linux is not very complex nowadays. You should find at
 least 20 Gb on your hard disk, backup all your data, download an iso
 image of the chosen distribution, burn it on a CD, DVD or USB key, and
 reboot your machine. The Ubuntu documentation is
-[[here|https://help.ubuntu.com/community/CommunityHelpWiki]]. Make it
-simple for the first time.
+[[here|https://help.ubuntu.com/community/CommunityHelpWiki]]. You want
+to make it simple for the first time, so you just have to follow the
+instructions of the installer.
 
-And remember **backup your data before installing Linux**. The
+But before that, **backup your data before installing Linux**. The
 installation is not dangerous if you make it right, but there is no
 protection. There is many harmful mistakes that you could do in the
 process.
@@ -49,15 +42,15 @@ machine. That guest OS (the one within the VM) will run as an
 application of the host OS (the one out of the VM, running on the real
 computer). 
 
-Using a VM is not optimal: both OS share the memory and CPU (so you
+Using a VM is not optimal: both OSes share the memory and CPU (so you
 turn a nice computer into two laggy machines), some mouse and
 keyboards actions are intercepted by the host OS and thus not possible
-within the VM. But that's still an interesting approach for the first weeks.
+within the VM. But that's still an interesting approach.
 
-I have several Windows VM on my Linux computer (to test my apps on
-Windows), but I guess that you want to install Linux in a VM on your
-Windows. I'm not very fluent on Windows but there is a plenty of
-tutorials for that. Here is
+I have a Windows VM on my Linux computer (to test my apps on Windows),
+but I guess that you want to install Linux in a VM on your Windows.
+I'm not very fluent on Windows but there is a plenty of tutorials for
+that. Here is
 [[one|http://www.wikihow.com/Install-Ubuntu-on-VirtualBox]]. It's
 maybe a bit old (not sure) but seems very detailed. If you have a
 better one, please drop me an email.
@@ -65,12 +58,12 @@ better one, please drop me an email.
 #### Booting Linux from a USB stick
 
 If you're really short on space on your disk (and cannot make any
-room), they you can install Linux on an USB stick. The advantage is
+room), then you can install Linux on an USB stick. The advantage is
 that you can have your Linux always with you, and use it on several
 computers. The main drawback is that it is very demanding on the USB
 stick. The cheap sticks that you get as goodies here and there will be
 slow and break soon, eating all your data! Make sure to use a correct
-stick, and to regularly backup your data.
+stick, and to regularly backup your data to another location.
 
 [[ClefAgreg|http://clefagreg.dnsalias.org/8.0/]] is a very pleasant
 solution to build such an USB stick (in French only, sorry). This is
@@ -81,14 +74,15 @@ software to the stick.
 
 [[TAILS|https://tails.boum.org/]] is another solution for Live USB
 Linux. The main goal of that project is not to easily create a
-development environment, but it offers all the features that we need,
-with a [[persistent storage|https://tails.boum.org/doc/first_steps/persistence/]] on the
-USB stick, and the ability to
-[[add extra softwares to the system|https://tails.boum.org/doc/advanced_topics/additional_software/]]
+development environment, but it still offers all the features that we
+need, with a [persistent
+storage](https://tails.boum.org/doc/first_steps/persistence/) on the
+USB stick, and the ability to [add extra softwares to the
+system](https://tails.boum.org/doc/advanced_topics/additional_software/)
 (although less efficiently than ClefAgreg). It seems to be more active
 and maybe better maintained.
 
-I cannot tell for sure: I have a real Linux partition and don't use
+But I cannot tell for sure: I have a real Linux partition and don't use
 such solution very often.
 
 ## Installing a decent editor
