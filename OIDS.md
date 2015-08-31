@@ -1,8 +1,8 @@
 This one is an open game project. The only instruction consists in a
 video presenting the gameplay of the OIDS game, a block buster of the
-late eighties.
+late eighties (click on the image). 
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/WxhmMGLVjQ4" frameborder="0" allowfullscreen></iframe>
+[![OIDS gameplay](http://img.youtube.com/vi/WxhmMGLVjQ4/0.jpg)](https://www.youtube.com/embed/WxhmMGLVjQ4)
 
 As you can see, this is somehow an extension of what we made
 before. You are a little lander exploring a cave, and the gravity
@@ -25,4 +25,4 @@ possible at all on this game engine, so you probably want to implement
 shooting and enemies before trying this. Try to always finish a
 feature before starting the next one.
 
-This it it! Go and have fun implementing your game!
+This is it! Go and have fun implementing your game!
