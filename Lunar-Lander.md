@@ -116,7 +116,7 @@ class Ground(engine.GameObject):
 	points = None
 	def __init__(self,points):
 		self.points = points
-		s = Shape("compound")
+		s = turtle.Shape("compound")
 		s.addcomponent(points, "black", "black")
 		turtle.register_shape('ground', s)
 		super().__init__(0,-HEIGHT/2+2, 0, 0, "ground", "black")

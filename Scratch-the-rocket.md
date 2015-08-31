@@ -109,7 +109,10 @@ light, and the motor should not be too powerful nor weak.
 
 ![First screencast of the Rocket game](rocket-step0.gif)
 
-It's turning into something already!
+It's turning into something already! Do not forget to backup a version
+of your code now. When you program, you need to backup many versions
+of your code. As a rule of thumb, as soon as a feature is working, you
+should make a backup before starting the next feature.
 
 ## Adding some flesh
 
@@ -169,7 +172,7 @@ And now, we need to add the ground. The easiest is to declare a
 compound shape, and add a set of points in it:
 
 ``` python
-	s = Shape("compound")
+	s = turtle.Shape("compound")
 	ground = ((-320, 120), (-280, 41), (-240, 27),
           (-200, 59), (-160, 25), (-120, 43), (-80, 56),
           (-40, 20), (0, 20), (40, 20), (80, 44),
