@@ -9,7 +9,7 @@ programming language. Absolute Python beginners should first spend
 some time on [[the PLM|http://webloria.loria.fr/~quinson/PLM/]], which
 is an online learning environment to learn the basics of
 programming. Some missions of the PLM could reveal interesting and
-challenging to intermediate ans advanced learners too ;)
+challenging to intermediate and advanced learners too ;)
 
 You also need [a working environment](Installing-Python3-on-Linux)
 with Python3 and [a decent code editor](A-decent-code-editor.md). You can
