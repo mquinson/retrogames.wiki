@@ -170,6 +170,9 @@ using the ```banner()``` function of the ```missile.py``` file).
 
 ![Third screencast of the Rocket game](rocket-step2.gif)
 
+Did you backup your code already? That's the last time I advise you to
+do so. I hope that it becomes an automatism already.
+
 ## Touch down and win (or not)
 
 And now, we need to add the ground. The easiest is to declare a
