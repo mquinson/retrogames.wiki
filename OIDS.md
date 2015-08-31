@@ -2,7 +2,7 @@ This one is an open game project. The only instruction consists in a
 video presenting the gameplay of the OIDS game, a block buster of the
 late eighties.
 
-(todo: youtube player)
+<iframe width="420" height="315" src="https://www.youtube.com/embed/WxhmMGLVjQ4" frameborder="0" allowfullscreen></iframe>
 
 As you can see, this is somehow an extension of what we made
 before. You are a little lander exploring a cave, and the gravity
