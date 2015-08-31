@@ -8,11 +8,11 @@ Table of Contents
 
 ## Warm up
 
-Before we start, if it's not done already, please [Install
-Linux](Installing-Python3-on-Linux) and a [decent
+Before we start, if it's not done already, please install a [decent
 editor](Installing-Python3-on-Linux#installing-a-decent-editor).
-Install the engine dependencies (```sudo apt-get install
-python3-tk```).  And finally, download and unpack the [game
+Install python3 to get the engine working (```sudo apt-get install
+python3-tk``` if you happen to use a Linux machine).  And finally,
+download and unpack the [game
 engine](http://pages.cpsc.ucalgary.ca/~aycock/engine.tar.gz).
 
 You can shortly try the provided games as an appetizer:
@@ -24,9 +24,9 @@ python3 asteroids.py
 python3 target.py
 ```
 
-You can try to read the source code of these game. You will probably
-find them easy by the end of this project, but it can surely seem a bit
-complex for now. You could prefer the eg-*.py example files.
+You can try to read the source code of these game but their complexity
+is not a good introduction to the framework.  You could prefer the
+eg-*.py example files that are much simpler. 
 
 Please have a look at the box example, reproduced here:
 ``` python
