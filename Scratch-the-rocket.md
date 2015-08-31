@@ -112,7 +112,9 @@ light, and the motor should not be too powerful nor weak.
 It's turning into something already! Do not forget to backup a version
 of your code now. When you program, you need to backup many versions
 of your code. As a rule of thumb, as soon as a feature is working, you
-should make a backup before starting the next feature.
+should make a backup before starting the next feature. That way, if
+you screw it up when implementing your next feature (which will happen
+in practice when you code), then you can easily restart from your backup.
 
 ## Adding some flesh
 
@@ -137,6 +139,8 @@ the motor. When space is pressed, I switch to the one with the motor:
 		lander.shape = "lander with motor"
 ```
 Then I switch back to the regular shape after 20 animation steps.
+
+When it works, don't forget to backup your code in a safe location.
 
 ## Let the sun shine
 
