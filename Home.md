@@ -16,7 +16,7 @@ editor](A-decent-code-editor.md). You can choose to use whichever
 environment you want, but I will only be able to [help you with
 Linux](Installing-Python3-on-Linux) questions as it is the only
 systems that I really know. It does NOT mean that you have to install
-linux for that assignment.
+Linux for that assignment.
 
 
 If you are ready, proceed to your first game creation: [[Scratch the rocket]].
