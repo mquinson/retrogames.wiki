@@ -1,12 +1,4 @@
-Table of Contents
-- [[Warm up|Scratch-the-rocket#warm-up]]
-- [[A game skeleton|Scratch-the-rocket#a-game-skeleton]]
-- [[Adding some flesh|Scratch-the-rocket#adding-some-flesh]]
-- [[Let the sun shine|Scratch-the-rocket#let-the-sun-shine]]
-- [[Touch down and win (or not)|Scratch-the-rocket#touch-down-and-win-or-not]]
-- [[Cleaning up|Scratch-the-rocket#cleaning-up]]
-
-## Warm up
+## Warming up
 
 Before we start, if it's not done already, please install a [decent
 editor](Installing-Python3-on-Linux#installing-a-decent-editor).
