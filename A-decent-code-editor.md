@@ -3,12 +3,9 @@ a decent code editor, while gedit is only barely decent. There are
 many sensible editors out there, and you should search for the one
 that you prefer.
 
-Real hackers will certainly prefer Vim. You can be certain that it is
-installed on every Unix box that you will ever encounter. Even if I
-don't use it when I have the choice, I learned its basic usage over
-the years. This [online game](http://vim-adventures.com/)
-constitutes a perfect introduction to Vim. And it's fun too, so you
-can play it even if you don't plan to use Vim on a day-to-day basis :)
+Unless you have a good reason, **you are strongly advised to use
+[geany](www.geany.org/) for this assignment**. The rest of this page
+is there for your erudition.
 
 Personally, I code using [Eclipse](http://www.eclipse.org) myself, but
 I'm not sure that I would advise you to start learning with Eclipse.
@@ -30,9 +27,19 @@ go for emacs (which would earn you my respect), you should just add
 the following to the file ~/.emacs to enable Ctrl-C and friends.
 ```(cua-mode t)```
 
+Real hackers will certainly prefer Vim. You can be certain that it is
+installed on every Unix box that you will ever encounter. Even if I
+don't use it when I have the choice, I learned its basic usage over
+the years. This [online game](http://vim-adventures.com/)
+constitutes a perfect introduction to Vim. And it's fun too, so you
+can play it even if you don't plan to use Vim on a day-to-day basis :)
+
 If you are using Mac, then you will probably like [Sublime
 Text](http://www.sublimetext.com/). Windows people sometimes prefer
-[Code::Blocks](http://www.codeblocks.org/), but the python
-documentation lists [several dozen of
+[Code::Blocks](http://www.codeblocks.org/), but I cannot appreciate
+any of these tools as I am forbidden to read their source code (ask me
+if you want an explanation). 
+
+Finally, the python documentation lists [several dozen of
 editors](https://wiki.python.org/moin/PythonEditors) that you can
 choose from.
