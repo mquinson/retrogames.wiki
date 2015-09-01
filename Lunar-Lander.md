@@ -149,7 +149,7 @@ Always remember: premature optimization is the root of all evil -- Knuth.
 ## Longer, Deeper, Larger, Better
 
 Your game is playable already, but it is very limited as the player
-know the map very. We will make it possible to explore larger maps
+know the map very quickly. We will make it possible to explore larger maps
 with a scrolling feature. The trick is simply that when the lander
 position comes too close of a border, we change the position of the
 ground and roof. While we are at it, we should change sun above for a
