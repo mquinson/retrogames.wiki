@@ -37,15 +37,15 @@ of the remaining fuel amount?
 As you can see, we could find enough extension ideas in that game to
 occupate a few years at least. This is the good thing when you program:
 there is always a nice thing that you could add to your pet project.
-Only your imagination is limiting.
+Only your imagination is limiting. And time.
 
-But your time until is rather limited, so you'd better do just as I
-do: dream of these features, play with the idea, think about how it
-could possibly be done. And then move on to something else such as
-speaking with friends and having fun outside, and forget about this
-little game ;)
+Your time is limited, so you'd better do just as I do: dream of these
+features, play with the idea, think about how it could possibly be
+done and mentally evaluate the alternatives. And then move on to
+something else such as speaking with friends and having fun outside,
+and forget about this little game ;)
 
 If your idea is sooooo cool that you feel like you NEED to implement
-this, drop me an email so that we can consider how cool this idea
-would be, add a paragraph to this page, and then move on to another
-project...
+this, drop me an email so that we can consider together how cool this
+idea would be, add a paragraph to this page, and then move on to
+another project...
