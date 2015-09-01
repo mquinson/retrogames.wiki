@@ -6,4 +6,3 @@
 
 [[Get a decent code editor|A-decent-code-editor]]
 
-[[Install your machine|Installing Python3 on Linux]]
