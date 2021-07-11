@@ -56,3 +56,8 @@ can integrate it in there (only if you want to). ```kazam```is a nice program to
 capture a screencast, while ```ffmpeg``` can be used to [convert this screencast
 to a gif](https://askubuntu.com/questions/648603/how-to-create-an-animated-gif-from-mp4-video-via-command-line).
 You can add a few sentences to describe your game.
+
+Here are some productions by the students before you.
+
+![2019: Lendy Mulot & Come Neyrand](2019-Mulot-Neyrand.gif)
+
